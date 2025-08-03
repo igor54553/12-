@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Гайд: Паління та Серце</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: #15191e;
+      color: #e0e0e0;
+      padding: 80px 20px 40px;
+      background-image: radial-gradient(circle at 25% 30%, rgba(90,178,126,0.06), transparent 50%),
+                        radial-gradient(circle at 75% 70%, rgba(255,154,0,0.06), transparent 50%);
+    }
+
+    .container {
+      max-width: 880px;
+      margin: auto;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(20px);
+      border-radius: 24px;
+      box-shadow: 0 20px 80px rgba(0,0,0,0.4);
+      padding: 50px 40px;
+      position: relative;
+    }
+
+    .container::before {
+      content: '';
+      position: absolute;
+      top: -40%;
+      left: -40%;
+      width: 180%;
+      height: 180%;
+      background: radial-gradient(circle, rgba(255,255,255,0.04), transparent 60%);
+      filter: blur(120px);
+      z-index: -1;
+      animation: floatGlow 20s infinite ease-in-out;
+    }
+
+    @keyframes floatGlow {
+      0%, 100% { transform: scale(1); opacity: 0.4; }
+      50% { transform: scale(1.05); opacity: 0.6; }
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.2rem;
+      background: linear-gradient(90deg, #5ab27e, #ff9a00, #5ab27e);
+      background-size: 400% 400%;
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      -webkit-text-fill-color: transparent;
+      animation: pulseTitle 6s ease-in-out infinite;
+      margin-bottom: 40px;
+    }
+
+    @keyframes pulseTitle {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+
+    h2, h3 {
+      font-size: 1.4rem;
+      margin-top: 40px;
+      margin-bottom: 20px;
+      color: #5ab27e;
+      text-align: left;
+    }
+
+    p {
+      font-size: 1.1rem;
+      color: #ccc;
+      margin-bottom: 20px;
+      line-height: 1.75;
+    }
+
+    ul {
+      list-style: none;
+      margin: 20px 0 40px;
+      padding-left: 0;
+    }
+
+    ul li {
+      position: relative;
+      padding-left: 40px;
+      margin-bottom: 16px;
+      font-size: 1.1rem;
+      color: #e4e4e4;
+    }
+
+    ul li::before {
+      content: "💣";
+      position: absolute;
+      left: 8px;
+      color: #ff6b6b;
+      font-size: 1.2rem;
+    }
+
+    .highlight {
+      background: rgba(90, 178, 126, 0.09);
+      border-left: 6px solid #5ab27e;
+      padding: 18px 24px;
+      border-radius: 14px;
+      font-weight: 600;
+      margin: 30px 0 40px;
+      color: #e4fef2;
+      box-shadow: 0 6px 25px rgba(90,178,126,0.15);
+      text-align: center;
+    }
+
+    .back-link {
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    .back-link a {
+      color: #aaf0c2;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.05rem;
+      transition: 0.3s;
+    }
+
+    .back-link a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 30px 20px;
+      }
+
+      h1 {
+        font-size: 1.7rem;
+      }
+
+      h2, h3 {
+        font-size: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>❤️‍🔥Паління</h1>
+
+    <h2>Вплив куріння на серцево-судинну систему</h2>
+
+    <p>Куріння може негативно вплинути на ваше здоров'я, зокрема на серцево-судинну систему, наступним чином:</p>
+
+    <ul>
+      <li>Збільшення рівня тригліцеридів</li>
+      <li>Зниження "хорошого" холестерину (ліпопротеїдів високої щільності)</li>
+    </ul>
+
+    <p>Куріння знижує рівень корисного холестерину, який допомагає захистити серце.</p>
+
+    <ul>
+      <li>Збільшення в'язкості крові</li>
+    </ul>
+
+    <p>Кров стає "густою", що підвищує ймовірність утворення тромбів, які можуть блокувати кровотік до серця та мозку.</p>
+
+    <ul>
+      <li>Пошкодження клітин, що вистилають судини зсередини</li>
+    </ul>
+
+    <p>Це призводить до погіршення стану кровоносних судин та підвищує ризик закупорки судин.</p>
+
+    <ul>
+      <li>Збільшення накопичення бляшок у кровоносних судинах</li>
+      <li>Звуження та потовщення кровоносних судин</li>
+    </ul>
+
+    <p>Це ускладнює кровотік у організмі.</p>
+
+    <h3>Підвищений ризик серцево-судинних захворювань</h3>
+
+    <p>Куріння збільшує ризик розвитку таких захворювань:</p>
+
+    <ul>
+      <li>Атеросклероз</li>
+      <li>Ішемічна хвороба серця</li>
+      <li>Інсульт</li>
+      <li>Атеросклероз периферичних артерій</li>
+      <li>Аневризми черевної аорти</li>
+    </ul>
+
+    <div class="highlight">Куріння підвищує ризик розвитку ішемічної хвороби серця у 2–4 рази та ризик інсульту у 2–4 рази в порівнянні з некурцями.</div>
+
+    <p>Навіть люди, які курять менше п'яти сигарет на день, можуть мати ранні ознаки серцево-судинних захворювань.</p>
+
+    <h2>Вплив пасивного куріння на серцево-судинну систему</h2>
+
+    <p>Пасивне куріння — це дим, що виходить від куріння тютюнових виробів (сигарети, сигари, кальяни). Його вдихають некурці вдома, на роботі або в публічних місцях.</p>
+
+    <h3>Наслідки пасивного куріння:</h3>
+
+    <ul>
+      <li>Ризик розвитку серцевих захворювань підвищується на 25–30%</li>
+      <li>Навіть короткочасне вдихання пошкоджує судини та згущує кров</li>
+    </ul>
+
+    <div class="highlight">Якщо після прочитаного вище Ви вирішили кинути палити — цей гайд точно піде вам на користь.</div>
+
+    <h2>Електронні сигарети</h2>
+    <p>Електронні сигарети підвищують ризик серцевої недостатності на 19%.</p>
+
+    <h2>Відмова від куріння: Ключ до здорового серця</h2>
+    <p>Кинути курити — одне з найважливіших рішень для зниження ризику серцево-судинних захворювань та смерті. Це стосується всіх, незалежно від віку чи стажу.</p>
+
+    <h3>Переваги відмови від куріння:</h3>
+    <ul>
+      <li>Зменшення запалення та тромбоутворення</li>
+      <li>Нормалізація холестерину (рівень ЛПВЩ зростає)</li>
+      <li>Сповільнення атеросклерозу</li>
+      <li>Зниження ризику ішемії, інсульту, аневризми</li>
+      <li>Менше шансів на фібриляцію, серцеву недостатність, тромбоемболію</li>
+    </ul>
+
+    <h3>Якщо вже є хвороби серця:</h3>
+    <p>Відмова від куріння знижує ризик повторного серцевого нападу та смерті.</p>
+
+    <h3>Як швидко знижується ризик?</h3>
+    <ul>
+      <li><strong>1–2 роки:</strong> ризик серцевого нападу різко зменшується</li>
+      <li><strong>3–6 років:</strong> ризик ІХС падає вдвічі</li>
+      <li><strong>5–10 років:</strong> поступове зменшення ризику інсульту</li>
+      <li><strong>15 років:</strong> ризик ІХС як у тих, хто ніколи не курив</li>
+    </ul>
+
+    <div class="highlight">Відмова від куріння — це крок до здорового майбутнього 💚</div>
+
+    <div class="back-link">
+      <a href="index.html">← Назад до гайдів</a>
+    </div>
+  </div>
+
+</body>
+</html>

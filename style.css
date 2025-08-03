@@ -1,0 +1,529 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Barlow Condensed', sans-serif;
+  background: #2b3136; /* темний фон */
+  color: #d6e0e0;
+  line-height: 1.6;
+  overflow-x: hidden;
+  padding-top: 10px;
+}
+
+/* ------------------- Базовий контейнер ------------------- */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 0;
+}
+
+/* ------------------- Header ------------------- */
+.new-header {
+  background: #1b1b1b;
+  padding: 20px 0;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.logo span {
+  color: #5ab27e;
+  font-weight: 800;
+}
+
+.navbar a {
+  color: #eaeaea;
+  margin-left: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.navbar a::after {
+  content: '';
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #5ab27e;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease-in-out;
+}
+
+.navbar a:hover {
+  color: #5ab27e;
+}
+
+.navbar a:hover::after {
+  transform: scaleX(1);
+}
+
+/* ------------------- Контент "Зміст" ------------------- */
+.content-overview {
+  margin-top: 180px;
+  background: transparent;
+}
+
+.content-wrapper-full {
+  display: flex;
+  flex-wrap: nowrap;
+  min-height: 600px;
+  border-radius: 20px;
+  overflow: hidden;
+  backdrop-filter: blur(18px);
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.25);
+}
+
+/* Зображення */
+.content-img-full {
+  flex: 0 0 42%;
+  background: #1f1f1f;
+  border-right: 4px solid #5ab27e;
+}
+
+.content-img-full img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: brightness(1.1);
+}
+
+/* Текст праворуч */
+.content-text-full {
+  padding: 50px 40px;
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(20px);
+  border-left: 6px solid #5ab27e;
+  color: #dce8e6;
+}
+
+.content-text-full h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+  border-bottom: 3px solid #5ab27e;
+}
+
+.content-text-full .intro-subtitle {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: #ffffff;
+  margin-bottom: 18px;
+}
+
+.content-list {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 20px;
+}
+
+.content-list li {
+  position: relative;
+  padding-left: 32px;
+  margin-bottom: 12px;
+  font-size: 1.15rem;
+  color: #e5e5e5;
+}
+
+.content-list li::before {
+  content: "🩺";
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 1.1rem;
+  color: #5ab27e;
+}
+
+/* ------------------- Блок КУРС ------------------- */
+.course-section {
+  margin-top: 120px;
+}
+
+.course-card {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 20px;
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.25);
+  padding: 60px 40px;
+  text-align: center;
+  transition: transform 0.3s ease;
+  animation: fadeUp 0.6s ease both;
+}
+
+
+
+
+.course-card::before {
+  content: "";
+  position: absolute;
+  top: -40%;
+  left: -30%;
+  width: 160%;
+  height: 160%;
+  background: radial-gradient(circle, rgba(90,178,126,0.08), transparent 70%);
+  animation: glowShift 15s linear infinite;
+  z-index: 0;
+}
+
+.course-info {
+  position: relative;
+  z-index: 1;
+}
+
+.course-info h2 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #5ab27e, #ff9a00, #5ab27e);
+  background-size: 300% 300%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 8s ease infinite;
+  margin-bottom: 25px;
+}
+
+.course-desc {
+  font-size: 1.2rem;
+  color: #ccc;
+  max-width: 750px;
+  margin: 0 auto 25px;
+  line-height: 1.6;
+}
+
+.course-price {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #aaf0c2;
+  margin-bottom: 30px;
+}
+
+.course-price span {
+  font-size: 1.6rem;
+  color: #5ab27e;
+}
+
+.buy-btn {
+  background: linear-gradient(to right, #ff9a00, #e08500);
+  color: white;
+  padding: 16px 32px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 8px 28px rgba(255,154,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: pulse 2.5s infinite ease-in-out;
+}
+
+.buy-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 12px 40px rgba(255,154,0,0.5);
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+@keyframes glowShift {
+  0% { transform: rotate(0deg) scale(1); }
+  50% { transform: rotate(180deg) scale(1.1); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+@keyframes shimmer {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+@media (max-width: 768px) {
+  .course-card {
+    padding: 35px 20px;
+  }
+
+  .course-info h2 {
+    font-size: 1.8rem;
+  }
+
+  .course-desc {
+    font-size: 1.05rem;
+  }
+
+  .buy-btn {
+    padding: 14px 24px;
+    font-size: 1rem;
+  }
+}
+
+
+
+/* ------------------- Блок гайдів ------------------- */
+.guide-section {
+  text-align: center;
+  margin-top: 150px;
+  padding: 50px 0;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.guide-section h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #ffffff;
+  text-transform: uppercase;
+}
+
+.guide-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+  padding: 0 20px;
+}
+
+.guide {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(16px);
+  border-radius: 20px;
+  padding: 30px 20px;
+  text-align: center;
+  text-decoration: none;
+  color: #e2e2e2;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+  transition: all 0.35s ease;
+  position: relative;
+  overflow: hidden;
+  animation: fadeUp 0.6s ease both;
+}
+
+.guide:nth-child(1) { animation-delay: 0s; }
+.guide:nth-child(2) { animation-delay: 0.1s; }
+.guide:nth-child(3) { animation-delay: 0.2s; }
+.guide:nth-child(4) { animation-delay: 0.3s; }
+.guide:nth-child(5) { animation-delay: 0.4s; }
+.guide:nth-child(6) { animation-delay: 0.5s; }
+
+.guide:hover {
+  transform: translateY(-8px) scale(1.03);
+  background: linear-gradient(135deg, rgba(90,178,126,0.1), rgba(255,154,0,0.1));
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+}
+
+.guide::before {
+  content: "🌿";
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 10px;
+  transition: transform 0.4s ease;
+}
+
+.guide:hover::before {
+  transform: scale(1.2) rotate(10deg);
+}
+
+.guide img {
+  width: 100%;
+  max-height: 160px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.guide h3 {
+  font-size: 1.4rem;
+  color: #ffffff;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.guide p {
+  font-size: 1rem;
+  color: #cfcfcf;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Адаптивність */
+@media (max-width: 768px) {
+  .guide-grid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+  }
+
+  .guide-section {
+    padding: 30px 0;
+  }
+}
+
+/* Анімація для появи */
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* ------------------- Мотиваційний блок ------------------- */
+.motivation-section {
+  margin-top: 80px;
+  background: rgba(255,255,255,0.03);
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.motivation-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.motivation-img {
+  flex: 0 0 45%;
+}
+
+.motivation-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-right: 4px solid #5ab27e;
+}
+
+.motivation-text {
+  flex: 1;
+  padding: 60px 40px;
+  color: #e2e2e2;
+}
+
+.motivation-text h2 {
+  font-size: 2rem;
+  border-bottom: 3px solid #5ab27e;
+  margin-bottom: 20px;
+}
+
+.motivation-text p {
+  font-size: 1.1rem;
+  margin-bottom: 14px;
+  line-height: 1.7;
+}
+
+/* ------------------- Footer ------------------- */
+footer {
+  background: rgba(255, 255, 255, 0.02);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid rgba(255,255,255,0.05);
+  box-shadow: 0 -5px 30px rgba(90, 178, 126, 0.1);
+  padding: 40px 0;
+  text-align: center;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+.socials a img {
+  width: 30px;
+  margin: 0 10px;
+  transition: transform 0.3s ease;
+}
+
+.socials a:hover img {
+  transform: scale(1.1);
+}
+
+/* ------------------- Media Queries ------------------- */
+@media (max-width: 992px) {
+  .content-wrapper-full {
+    flex-direction: column;
+  }
+
+  .content-img-full {
+    width: 100%;
+    height: 300px;
+  }
+
+  .content-text-full {
+    padding: 30px 20px;
+  }
+
+  .motivation-wrapper {
+    flex-direction: column;
+  }
+
+  .motivation-img {
+    width: 100%;
+    height: 260px;
+  }
+
+  .motivation-text {
+    padding: 30px 20px;
+  }
+
+  .course-card {
+    flex-direction: column;
+  }
+
+  .course-img {
+    width: 100%;
+    height: 240px;
+  }
+
+  .course-info {
+    padding: 30px 20px;
+    text-align: center;
+  }
+}
+
+/* ------------------- Анімації ------------------- */
+@keyframes glowCard {
+  0% {
+    box-shadow: 0 10px 35px rgba(90, 178, 126, 0.1);
+  }
+  100% {
+    box-shadow: 0 20px 60px rgba(90, 178, 126, 0.25);
+  }
+}
+
+@keyframes breathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
